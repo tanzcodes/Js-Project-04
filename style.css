@@ -1,0 +1,52 @@
+body {
+            background-color: #0d1b1e; /* Dark background */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .card {
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 2px solid #00d2ff;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(0, 210, 255, 0.3);
+            width: 320px;
+        }
+
+        h2 { color: yellow; margin-bottom: 5px; }
+        p { color: #ccc; font-size: 18px; }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 20px 0;
+            background: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 5px;
+            color: #00d2ff;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: yellow;
+            border: none;
+            border-radius: 5px;
+            color: black;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        #message {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #00ffcc;
+        }
